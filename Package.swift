@@ -62,12 +62,24 @@ let package = Package(
             targets: ["ChartboostYandexMobileAdsAdaptersWrapper"]
         ),
         .library(
+            name: "zMaticooYandexMobileAdsAdapters",
+            targets: ["zMaticooYandexMobileAdsAdaptersWrapper"]
+        ),
+        .library(
             name: "InMobiYandexMobileAdsAdapters",
             targets: ["InMobiYandexMobileAdsAdaptersWrapper"]
         ),
         .library(
             name: "PangleYandexMobileAdsAdapters",
             targets: ["PangleYandexMobileAdsAdaptersWrapper"]
+        ),
+        .library(
+            name: "BigoADSYandexMobileAdsAdapters",
+            targets: ["BigoADSYandexMobileAdsAdaptersWrapper"]
+        ),
+        .library(
+            name: "BidMachineYandexMobileAdsAdapters",
+            targets: ["BidMachineYandexMobileAdsAdaptersWrapper"]
         ),
         .library(
             name: "MolocoYandexMobileAdsAdapters",
@@ -92,41 +104,47 @@ let package = Package(
                 "StartAppYandexMobileAdsAdaptersWrapper",
                 "UnityAdsYandexMobileAdsAdaptersWrapper",
                 "ChartboostYandexMobileAdsAdaptersWrapper",
+                "zMaticooYandexMobileAdsAdaptersWrapper",
                 "InMobiYandexMobileAdsAdaptersWrapper",
                 "PangleYandexMobileAdsAdaptersWrapper",
+                "BigoADSYandexMobileAdsAdaptersWrapper",
+                "BidMachineYandexMobileAdsAdaptersWrapper",
                 "MolocoYandexMobileAdsAdaptersWrapper"
             ]
         )
     ],
     dependencies: [
-        .package(url: "https://github.com/Tapjoy/swift-packages", .upToNextMinor(from: "14.8.0")),
-        .package(url: "https://github.com/googleads/swift-package-manager-google-mobile-ads", .upToNextMinor(from: "13.11.0")),
-        .package(url: "https://github.com/Vungle/VungleAdsSDK-SwiftPackageManager", .upToNextMinor(from: "7.7.8")),
-        .package(url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package", .upToNextMinor(from: "13.6.4")),
+        .package(url: "https://github.com/Tapjoy/swift-packages", .upToNextMinor(from: "14.9.0")),
+        .package(url: "https://github.com/googleads/swift-package-manager-google-mobile-ads", .upToNextMinor(from: "13.12.0")),
+        .package(url: "https://github.com/Vungle/VungleAdsSDK-SwiftPackageManager", .upToNextMinor(from: "7.8.0")),
+        .package(url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package", .upToNextMinor(from: "13.7.0")),
         .package(url: "https://github.com/myTargetSDK/mytarget-ios-spm", .upToNextMinor(from: "5.46.0")),
-        .package(url: "https://github.com/Mintegral-official/MintegralAdSDK-Swift-Package", .upToNextMinor(from: "8.1.7")),
-        .package(url: "https://github.com/inner-active/DTExchangeSDK-iOS-SPM", .upToNextMinor(from: "8.5.0")),
+        .package(url: "https://github.com/Mintegral-official/MintegralAdSDK-Swift-Package", .upToNextMinor(from: "8.1.9")),
+        .package(url: "https://github.com/inner-active/DTExchangeSDK-iOS-SPM", .upToNextMinor(from: "8.5.1")),
         .package(url: "https://github.com/ironsource-mobile/LevelPlay-Swift-Package", .upToNextMinor(from: "9.7.0")),
         .package(url: "https://github.com/StartApp-SDK/StartAppSDK-SwiftPackage", .upToNextMinor(from: "4.15.0")),
-        .package(url: "https://github.com/Unity-Technologies/Unity-Ads-Swift-Package", .upToNextMinor(from: "4.21.0")),
+        .package(url: "https://github.com/Unity-Technologies/Unity-Ads-Swift-Package", .upToNextMinor(from: "4.22.0")),
         .package(url: "https://github.com/ChartBoost/chartboost-monetization-ios-sdk", .upToNextMinor(from: "9.14.2")),
+        .package(url: "https://github.com/cloudadrd/zMaticooPodSpec.git", exact: "2.3.3"),
         .package(url: "https://github.com/InMobi/InMobiSDK-Swift-Package", .upToNextMinor(from: "11.5.0")),
-        .package(url: "https://github.com/bytedance/AdsGlobalPackage", .upToNextMinor(from: "8.2.0-release.8")),
+        .package(url: "https://github.com/bytedance/AdsGlobalPackage", .upToNextMinor(from: "8.3.0-release.9")),
+        .package(url: "https://github.com/bigo-ads/BigoADS-Swift-Package", .upToNextMinor(from: "6.1.0")),
+        .package(url: "https://github.com/bidmachine/BidMachine-SPM", .upToNextMinor(from: "3.8.2")),
         .package(url: "https://github.com/moloco/moloco-sdk-ios-spm", .upToNextMinor(from: "4.11.1")),
-        .package(url: "https://github.com/ironsource-mobile/LevelPlay-AdMob-Adapter-Swift-Package", exact: "5.17.0"),
-        .package(url: "https://github.com/ironsource-mobile/LevelPlay-AppLovin-Adapter-Swift-Package", exact: "5.9.0"),
+        .package(url: "https://github.com/ironsource-mobile/LevelPlay-AdMob-Adapter-Swift-Package", exact: "5.19.0"),
+        .package(url: "https://github.com/ironsource-mobile/LevelPlay-AppLovin-Adapter-Swift-Package", exact: "5.10.0"),
         .package(url: "https://github.com/ironsource-mobile/LevelPlay-Facebook-Adapter-Swift-Package", exact: "5.5.0"),
-        .package(url: "https://github.com/ironsource-mobile/LevelPlay-Fyber-Adapter-Swift-Package", exact: "5.13.0"),
+        .package(url: "https://github.com/ironsource-mobile/LevelPlay-Fyber-Adapter-Swift-Package", exact: "5.14.0"),
         .package(url: "https://github.com/ironsource-mobile/LevelPlay-MyTarget-Adapter-Swift-Package", exact: "5.13.0"),
-        .package(url: "https://github.com/ironsource-mobile/LevelPlay-UnityAds-Adapter-Swift-Package", exact: "5.13.0"),
-        .package(url: "https://github.com/ironsource-mobile/LevelPlay-Vungle-Adapter-Swift-Package", exact: "5.16.0"),
-        .package(url: "https://github.com/ironsource-mobile/LevelPlay-Mintegral-Adapter-Swift-Package", exact: "5.21.0"),
-        .package(url: "https://github.com/ironsource-mobile/LevelPlay-Pangle-Adapter-Swift-Package", exact: "5.33.0"),
-        .package(url: "https://github.com/ironsource-mobile/LevelPlay-BidMachine-Adapter-Swift-Package", exact: "5.9.0"),
+        .package(url: "https://github.com/ironsource-mobile/LevelPlay-UnityAds-Adapter-Swift-Package", exact: "5.14.0"),
+        .package(url: "https://github.com/ironsource-mobile/LevelPlay-Vungle-Adapter-Swift-Package", exact: "5.17.0"),
+        .package(url: "https://github.com/ironsource-mobile/LevelPlay-Mintegral-Adapter-Swift-Package", exact: "5.23.0"),
+        .package(url: "https://github.com/ironsource-mobile/LevelPlay-Pangle-Adapter-Swift-Package", exact: "5.37.0"),
+        .package(url: "https://github.com/ironsource-mobile/LevelPlay-BidMachine-Adapter-Swift-Package", exact: "5.11.0"),
         .package(url: "https://github.com/ironsource-mobile/LevelPlay-Bigo-Adapter-Swift-Package", exact: "5.12.0"),
-        .package(url: "https://github.com/ironsource-mobile/LevelPlay-InMobi-Adapter-Swift-Package", exact: "5.10.0"),
+        .package(url: "https://github.com/ironsource-mobile/LevelPlay-InMobi-Adapter-Swift-Package", exact: "5.11.0"),
         .package(url: "https://github.com/ironsource-mobile/LevelPlay-Moloco-Adapter-Swift-Package", exact: "5.20.0"),
-        .package(url: "https://github.com/yandexmobile/yandex-ads-sdk-ios", .upToNextMinor(from: "8.7.1")),
+        .package(url: "https://github.com/yandexmobile/yandex-ads-sdk-ios", .upToNextMinor(from: "8.8.0")),
     ],
     targets: [
         .target(
@@ -139,8 +157,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "YandexMobileAdsOfferwall",
-            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/YandexMobileAdsOfferwall/8.7.1/spm/c104a1c1-e757-42e4-90e5-1e335a60186e.zip",
-            checksum: "a4cc852ca204504c425b72fb11bf65ad58b78faae9857562e4ab55de36d03166"
+            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/YandexMobileAdsOfferwall/8.8.0/spm/0282a3ed-2611-4c3d-8c86-5bdeec0f0df9.zip",
+            checksum: "d40a3f38ea7385a6671cbed43a1f11bc6c9376a96f102cee47d1fa998acb6f0c"
         ),
         .target(
             name: "YandexMobileAdsMediationExtrasWrapper",
@@ -258,6 +276,14 @@ let package = Package(
             ]
         ),
         .target(
+            name: "zMaticooYandexMobileAdsAdaptersWrapper",
+            dependencies: [
+                .product(name: "MaticooSDK", package: "zMaticooPodSpec"),
+                .target(name: "zMaticooYandexMobileAdsAdapters"),
+                .product(name: "YandexMobileAds", package: "yandex-ads-sdk-ios"),
+            ]
+        ),
+        .target(
             name: "InMobiYandexMobileAdsAdaptersWrapper",
             dependencies: [
                 .product(name: "InMobiSDK", package: "InMobiSDK-Swift-Package"),
@@ -274,6 +300,22 @@ let package = Package(
             ]
         ),
         .target(
+            name: "BigoADSYandexMobileAdsAdaptersWrapper",
+            dependencies: [
+                .product(name: "BigoADS", package: "BigoADS-Swift-Package"),
+                .target(name: "BigoADSYandexMobileAdsAdapters"),
+                .product(name: "YandexMobileAds", package: "yandex-ads-sdk-ios"),
+            ]
+        ),
+        .target(
+            name: "BidMachineYandexMobileAdsAdaptersWrapper",
+            dependencies: [
+                .product(name: "BidMachine", package: "BidMachine-SPM"),
+                .target(name: "BidMachineYandexMobileAdsAdapters"),
+                .product(name: "YandexMobileAds", package: "yandex-ads-sdk-ios"),
+            ]
+        ),
+        .target(
             name: "MolocoYandexMobileAdsAdaptersWrapper",
             dependencies: [
                 .product(name: "MolocoSDK", package: "moloco-sdk-ios-spm"),
@@ -283,88 +325,103 @@ let package = Package(
         ),
         .binaryTarget(
             name: "YandexMobileAdsAdMobAdapters",
-            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/YandexMobileAdsAdMobAdapters/8.7.1.0/spm/e5b7e335-d8f3-4a68-a003-e7665d199ef0.zip",
-            checksum: "a2beaa176844d4fbcfd51bfd50777f0c6c18b1593ae856ce42e82a7fac8bf998"
+            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/YandexMobileAdsAdMobAdapters/8.8.0.0/spm/d2feee64-20bd-41e9-bf2b-978993f93e5c.zip",
+            checksum: "95778d5ebfa69d61f532fd34277d467fce5757c46e5c9dd0a1a390208a61160f"
         ),
         .binaryTarget(
             name: "YandexMobileAdsAppLovinAdapters",
-            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/YandexMobileAdsAppLovinAdapters/8.7.1.0/spm/930945d1-7631-4276-a6c9-17d1ad61ffaa.zip",
-            checksum: "4428a25e8016529af47f0605d1fe6baad3fcc9e6b7ef416e049f10b30d6d8c51"
+            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/YandexMobileAdsAppLovinAdapters/8.8.0.0/spm/3e24ff39-ce2f-4adc-98ce-42d035ec3b9d.zip",
+            checksum: "6e4d80ed951c49a1744c32219e491b352daa83bb7cc55fc823db42591b28c201"
         ),
         .binaryTarget(
             name: "GoogleYandexMobileAdsAdapters",
-            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/GoogleYandexMobileAdsAdapters/13.11.0.1/spm/5d6a3d3d-60e2-4687-98a9-35f9dc484ee0.zip",
-            checksum: "11b7ec09a651ddc1df8e003c5c05f9f0d312f0b00d67776f2008b1872d340b6d"
+            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/GoogleYandexMobileAdsAdapters/13.12.0.0/spm/33929508-9b97-4b73-859c-6b61182a40d1.zip",
+            checksum: "1db16978b60bd896f412ebb23f2e684ddedd5151da9cb9bb35481b3da7f11956"
         ),
         .binaryTarget(
             name: "VungleYandexMobileAdsAdapters",
-            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/VungleYandexMobileAdsAdapters/7.7.8.1/spm/cc991128-8098-490d-9b63-3cf1ead140bf.zip",
-            checksum: "25a334258aeb09efb3c23f6f594ff4d00d6fc43beea7520d13c49f3f5d3dd7d2"
+            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/VungleYandexMobileAdsAdapters/7.8.0.0/spm/cf01b26f-dae9-4dfb-923d-962d6c4e210d.zip",
+            checksum: "cbfc5ecab41158fb4580719fd2139e737e9d78fa46824279a7ecb4615e158f1b"
         ),
         .binaryTarget(
             name: "AppLovinYandexMobileAdsAdapters",
-            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/AppLovinYandexMobileAdsAdapters/13.6.4.3/spm/46171a1b-8b7f-405c-ae32-2d458654f4b0.zip",
-            checksum: "63ef45b6846e7a449b20557ea8bcb1e1b48f29875159c07d17397f79cb6b56cb"
+            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/AppLovinYandexMobileAdsAdapters/13.7.0.0/spm/d093e684-38e4-46e5-9de9-01d47b883c84.zip",
+            checksum: "770201b7132941e5e42daf1d1cfa40e381252f4eb93143d30a2028614a5b6d4f"
         ),
         .binaryTarget(
             name: "MyTargetYandexMobileAdsAdapters",
-            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/MyTargetYandexMobileAdsAdapters/5.46.0.1/spm/7321dc3a-c28c-4f06-8904-659332429c23.zip",
-            checksum: "016a1d821540cfba65f9cfa37211383fefc351f29da61cef19d7322b34869fe2"
+            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/MyTargetYandexMobileAdsAdapters/5.46.0.2/spm/f56f5f41-092a-4e1f-8a88-0ed6a061f2d0.zip",
+            checksum: "3893c174909c09659d504b4c7a768b6cff6511502344d056bace3bf7921015e0"
         ),
         .binaryTarget(
             name: "MintegralYandexMobileAdsAdapters",
-            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/MintegralYandexMobileAdsAdapters/8.1.7.1/spm/59997b00-1786-456b-ad7c-e61ee92ba4a1.zip",
-            checksum: "e24e6670ce911420a04ee6aa4bd743c242bc4093d938f43a05c565d975710939"
+            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/MintegralYandexMobileAdsAdapters/8.1.9.0/spm/a208a7c7-d18e-4585-b4b6-9ebc1a354353.zip",
+            checksum: "a8032d2106d18bda57a4226eae35273c493129b5b66f5efd77586ad55ebc54c8"
         ),
         .binaryTarget(
             name: "DigitalTurbineYandexMobileAdsAdapters",
-            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/DigitalTurbineYandexMobileAdsAdapters/8.5.0.1/spm/92b9f084-7e6d-491b-b634-29186fd69759.zip",
-            checksum: "cf076fca9c1dfb68c110240a92c2884abc35172ec030e9f414c03d69d13f145d"
+            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/DigitalTurbineYandexMobileAdsAdapters/8.5.1.0/spm/a147fe42-8c22-43f0-9b0c-58a5116a0126.zip",
+            checksum: "fe671f1da13b81cab7aa054da9fc1a2a331f5ad4701671bc02f7eb5b87dcb120"
         ),
         .binaryTarget(
             name: "IronSourceYandexMobileAdsAdapters",
-            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/IronSourceYandexMobileAdsAdapters/9.7.0.1/spm/98d5e2dc-dc64-443e-b760-b13568196416.zip",
-            checksum: "cc57d7f45447032d7776af66db9fccc4c03088d7671d40b24408066ce61a25df"
+            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/IronSourceYandexMobileAdsAdapters/9.7.0.2/spm/8355e2da-7cef-46a3-a5ec-825f4f53216f.zip",
+            checksum: "80cd6bfd8dd1f721baf64fea4724e32036530861de18ffcde10c05905ff67813"
         ),
         .binaryTarget(
             name: "StartAppYandexMobileAdsAdapters",
-            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/StartAppYandexMobileAdsAdapters/4.15.0.1/spm/fe52685b-f8ab-4678-b9a5-cf9410ebcea0.zip",
-            checksum: "ca3b932b47de0e2cd026395412afa64db4d294eff0318a21cbc96d97e523fc02"
+            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/StartAppYandexMobileAdsAdapters/4.15.0.2/spm/7be10e03-e8d3-445f-a992-f7b02d40dcc3.zip",
+            checksum: "70bb6e9209ae64218f74ae68164669e2aa9137f6a5d92f9afb1c41908635751a"
         ),
         .binaryTarget(
             name: "UnityAdsYandexMobileAdsAdapters",
-            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/UnityAdsYandexMobileAdsAdapters/4.21.0.1/spm/8913a370-bb65-4adc-8e30-6fcdc9d91815.zip",
-            checksum: "6c0517ff356b776c91e754ad6ef4bf5ab8355af0ff78e017d929f4d8343a26c7"
+            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/UnityAdsYandexMobileAdsAdapters/4.22.0.0/spm/9f257721-db05-447b-9ffc-4224752caefd.zip",
+            checksum: "bedf5caf3b504390e699cfad623e176f349dc21977ff6caf50a6d444ca814b9c"
         ),
         .binaryTarget(
             name: "ChartboostYandexMobileAdsAdapters",
-            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/ChartboostYandexMobileAdsAdapters/9.14.2.1/spm/f927af35-bae9-4f49-93fd-594f22bae4bb.zip",
-            checksum: "328ef688e0bddf23d049849e93b72633e379a708e4d7f334e80d5510503ab9b3"
+            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/ChartboostYandexMobileAdsAdapters/9.14.2.2/spm/3a683d59-b539-449c-9314-b6604265cd11.zip",
+            checksum: "1675895112f1b3ada775183e8472f670b8609dc8f3d5b63c37cb56c98d9983b7"
+        ),
+        .binaryTarget(
+            name: "zMaticooYandexMobileAdsAdapters",
+            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/zMaticooYandexMobileAdsAdapters/2.3.3.0/spm/29366ba1-8b86-43d7-b691-65e8c09c8baa.zip",
+            checksum: "a6e1e0ce69d6db8a9d75b9ca5f3dd25a91cd23ffb7ec0740a4b6382791b13c8f"
         ),
         .binaryTarget(
             name: "InMobiYandexMobileAdsAdapters",
-            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/InMobiYandexMobileAdsAdapters/11.5.0.1/spm/b515d732-1f01-458e-9510-49a6f30e18b6.zip",
-            checksum: "cd780680ff9b2f4927ce27ba98a9624f23e5d9114ee915bf9494eb3bb3192532"
+            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/InMobiYandexMobileAdsAdapters/11.5.0.2/spm/a0d3c4a1-839d-49bb-a3c9-03585d72caa5.zip",
+            checksum: "3385255f03b0c7020e40e3191aae7ff11a91f236d8c26ac27b6c495ee22bdc64"
         ),
         .binaryTarget(
             name: "PangleYandexMobileAdsAdapters",
-            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/PangleYandexMobileAdsAdapters/8.2.0.1/spm/39d627b5-1c6d-48e5-900c-a219a961c93d.zip",
-            checksum: "91510fd7ed8db2a70f08cf8f9cc24601aadcdbf6556e91d6b5324d8e1d0e5c83"
+            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/PangleYandexMobileAdsAdapters/8.3.0.0/spm/54368365-4fbe-4ccd-b926-21344d6b2c22.zip",
+            checksum: "8dacde30f4403e5910264b9915ae4592a0efd46b363f353a3b83925c2f370380"
+        ),
+        .binaryTarget(
+            name: "BigoADSYandexMobileAdsAdapters",
+            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/BigoADSYandexMobileAdsAdapters/6.1.0.2/spm/21586dac-2f64-457f-b24e-373a4dbf47f8.zip",
+            checksum: "c8a1afbef82c841d0e9e802f16917ae9a407d59624b7f2ae129481a9190bf232"
+        ),
+        .binaryTarget(
+            name: "BidMachineYandexMobileAdsAdapters",
+            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/BidMachineYandexMobileAdsAdapters/3.8.2.0/spm/a2a0d4eb-b919-41eb-85f5-7507fa73a55e.zip",
+            checksum: "aeabf07aa7c87a52ed09f9e7782c1819bc06f1b04db1624703b486b950b0c397"
         ),
         .binaryTarget(
             name: "MolocoYandexMobileAdsAdapters",
-            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/MolocoYandexMobileAdsAdapters/4.11.1.1/spm/f6f9490e-0ae1-4fc4-83e4-daccae8c6e36.zip",
-            checksum: "6aaae62c09fef5dbf80021ad4376249461dec770ee1cbd935069e3ca8bbb9aeb"
+            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/MolocoYandexMobileAdsAdapters/4.11.1.2/spm/4444eac4-8419-4091-815e-41d24087fde7.zip",
+            checksum: "10d87e1eb259e743cbbacdf2be0f4a7b95d2e3cd6ba57f5c98846cb51933f6f7"
         ),
         .binaryTarget(
             name: "YandexMobileAdsMediation",
-            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/YandexMobileAdsMediation/8.7.1/spm/17e644d6-e418-4c90-a679-c115a72c4681.zip",
-            checksum: "ddf20bf8279770b0ebd57e9274ca95e09334a89df87b7e149055f4ab2473b375"
+            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/YandexMobileAdsMediation/8.8.0/spm/f2f473f8-0ab6-4018-8936-d244a27f234f.zip",
+            checksum: "638890898be14af972a3c140b77f573ce4d7836531d78c51b708e8c4f6674750"
         ),
         .binaryTarget(
             name: "YandexMobileAdsMediationExtras",
-            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/YandexMobileAdsMediationExtras/8.7.1/spm/f321f931-e511-4c80-a5ce-f952e1da9776.zip",
-            checksum: "d3a9e3a12570a56026c6cfa0c20a6c7a80318c3ea7886f0e38ff624ded8ef56c"
+            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/YandexMobileAdsMediationExtras/8.8.0/spm/26081c0b-f456-45c8-b95e-79f370c82c1e.zip",
+            checksum: "01210a966d6f7c8172864cd439912c1b4561229944b284075cd2872d0313a515"
         )
     ]
 )
