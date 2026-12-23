@@ -157,8 +157,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "YandexMobileAdsOfferwall",
-            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/YandexMobileAdsOfferwall/8.8.1/spm/6922a834-b5c8-40ef-be24-55544179c938.zip",
-            checksum: "ae13717a3a8ff12c96ac3ce79a71d07edd9547b5bb84bcd779f1b6387b4ec1e0"
+            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/YandexMobileAdsOfferwall/8.8.2/spm/85e7eaf0-55ca-41e6-a0ff-1dec57132dc1.zip",
+            checksum: "e00a470a3081db71578f471cbb414c2f27c36275e073c41b6a1aee2feb4c8cfb"
         ),
         .target(
             name: "YandexMobileAdsMediationExtrasWrapper",
@@ -325,103 +325,103 @@ let package = Package(
         ),
         .binaryTarget(
             name: "YandexMobileAdsAdMobAdapters",
-            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/YandexMobileAdsAdMobAdapters/8.8.1.0/spm/04e4ca5c-8de7-4523-bc7a-5177c15014af.zip",
-            checksum: "0eeec191db1213416317a0df174396add835b33fb73cbd40859f127671eb3529"
+            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/YandexMobileAdsAdMobAdapters/8.8.1.1/spm/f29e01ce-e175-4617-80e0-2d1bfb2eddbd.zip",
+            checksum: "a7747b60a5b3768d50c00b515aa427264b8aeb8773e054a0e47caf2fb1c9f360"
         ),
         .binaryTarget(
             name: "YandexMobileAdsAppLovinAdapters",
-            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/YandexMobileAdsAppLovinAdapters/8.8.1.0/spm/7191858f-34ce-4b8b-a6f9-1c0673012525.zip",
-            checksum: "503ffdd3418aa389164d0516a9383e88d8c49ecd3e77a23dfe04198f68a52675"
+            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/YandexMobileAdsAppLovinAdapters/8.8.1.1/spm/7e772e37-bd0e-45d9-be8b-1ae71a858af3.zip",
+            checksum: "f1f70bf4ce956957ab76ca23c128c1784e16a36fc847b76a5f763920fbd29bcc"
         ),
         .binaryTarget(
             name: "GoogleYandexMobileAdsAdapters",
-            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/GoogleYandexMobileAdsAdapters/13.12.0.1/spm/4d461688-9185-42df-80a1-f0dc6affec28.zip",
-            checksum: "b9408476cba3e8ebbf1fc0c29c7e2ff6a73ba3ecc0f4b5f985d0e97caecaa978"
+            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/GoogleYandexMobileAdsAdapters/13.12.0.2/spm/ef30c12e-7288-418e-8343-4ac054b51304.zip",
+            checksum: "7e24433c1254c84c8302a5d12a474087d4702fc23f5c1bc19a5a246acc4e29a4"
         ),
         .binaryTarget(
             name: "VungleYandexMobileAdsAdapters",
-            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/VungleYandexMobileAdsAdapters/7.8.0.1/spm/b5a6dc04-427a-4a22-92b3-11126b2e4678.zip",
-            checksum: "86b905910114d2485c5442c621fa44e7784a20cc50278cd26fabacb9c33070c2"
+            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/VungleYandexMobileAdsAdapters/7.8.0.2/spm/2e53c9df-1a04-470f-8787-c1a1e70b7a20.zip",
+            checksum: "4e99edc0f785df19c66ad0df9d5aa47c46b422c46bce29f4d9ba092e374d96aa"
         ),
         .binaryTarget(
             name: "AppLovinYandexMobileAdsAdapters",
-            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/AppLovinYandexMobileAdsAdapters/13.7.0.1/spm/4f08c8da-9c48-45df-8be8-30378a61c992.zip",
-            checksum: "39739fb0fd31f74a9668a72c39fa2acc32b5d41ef75cf70fec6f2ec7936de56e"
+            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/AppLovinYandexMobileAdsAdapters/13.7.0.2/spm/280db032-8465-4e91-a782-d9e92ac82c45.zip",
+            checksum: "73d6ed660d1acc5adef6efd6957f031aed35d05fe42fc827f0c80f5177094ef1"
         ),
         .binaryTarget(
             name: "MyTargetYandexMobileAdsAdapters",
-            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/MyTargetYandexMobileAdsAdapters/5.46.0.3/spm/f81bc556-e666-40e6-b754-691a0e31d209.zip",
-            checksum: "a3d527db72a3f6eda9f0497b941011f2da2d23e8455dfd64a1ca0194f9dd16ce"
+            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/MyTargetYandexMobileAdsAdapters/5.46.0.4/spm/69b7c5fa-f695-4312-8748-17eaa431ecfd.zip",
+            checksum: "4de859a1d22d78c657f53a0621e1eef9a5c9e9887b53fade0f1ac0b882737dd0"
         ),
         .binaryTarget(
             name: "MintegralYandexMobileAdsAdapters",
-            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/MintegralYandexMobileAdsAdapters/8.1.9.1/spm/532c5ff9-a379-4381-b654-0b2511db8bdb.zip",
-            checksum: "ce2ea2d515188d4fbcac1c84f42d8da80f4238317c658a2f563d692b280629d8"
+            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/MintegralYandexMobileAdsAdapters/8.1.9.2/spm/738ce885-da95-4a34-84c6-31d8e389de08.zip",
+            checksum: "5c601df73efd3383b76df54b66d0dfd8e2c8644c074f1ff74d014018c6e48457"
         ),
         .binaryTarget(
             name: "DigitalTurbineYandexMobileAdsAdapters",
-            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/DigitalTurbineYandexMobileAdsAdapters/8.5.1.1/spm/b11268b0-277a-45b2-ba47-d3efbedc77d1.zip",
-            checksum: "c4619719d56deec004d7228f3629d2fad089acfb7ebf38d2cc8d0fdc69599df4"
+            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/DigitalTurbineYandexMobileAdsAdapters/8.5.1.2/spm/18211786-0c3e-4622-9f5e-26abbab43ebe.zip",
+            checksum: "4f0851fdf66fcbafb607b646105eb0772c165a5eba784f3854b72d26fc93adf2"
         ),
         .binaryTarget(
             name: "IronSourceYandexMobileAdsAdapters",
-            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/IronSourceYandexMobileAdsAdapters/9.7.0.3/spm/ea789cf8-41fc-4bf8-af68-1821f6adac94.zip",
-            checksum: "8c086a3d569deefe44848c02b8bb7c3f41beddb2606a2142e191456fa7501765"
+            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/IronSourceYandexMobileAdsAdapters/9.7.0.4/spm/a82a37df-1461-4dee-8408-d9a391c1e8bf.zip",
+            checksum: "3cb96ef08d7cc393598af95e8c219d0394ce8781fe8a319d418db45a76a5f139"
         ),
         .binaryTarget(
             name: "StartAppYandexMobileAdsAdapters",
-            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/StartAppYandexMobileAdsAdapters/4.15.0.3/spm/c4490889-5966-40ee-a0b7-5e697f75bc39.zip",
-            checksum: "0b169ad8508e14d6e63031a940aecb28086ce20e5f774149ff89a95385e12841"
+            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/StartAppYandexMobileAdsAdapters/4.15.0.4/spm/c01587db-a94a-4776-b9f9-bb3887b6ffa0.zip",
+            checksum: "49ee4643201db0869b19466ae01e564e4a76564ea625858bc098535be1617c31"
         ),
         .binaryTarget(
             name: "UnityAdsYandexMobileAdsAdapters",
-            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/UnityAdsYandexMobileAdsAdapters/4.22.0.1/spm/3844323b-01fb-4094-a002-3eecb808449f.zip",
-            checksum: "2104b6edcf667331b1ba73580ced889b6091ab84b4581953d1998076e52b1052"
+            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/UnityAdsYandexMobileAdsAdapters/4.22.0.2/spm/80488c63-056a-4e05-94c6-21733bb3d544.zip",
+            checksum: "beecaba4ca25b1017dad686171ef648d45893036ba14ec331edbd9ef6de48903"
         ),
         .binaryTarget(
             name: "ChartboostYandexMobileAdsAdapters",
-            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/ChartboostYandexMobileAdsAdapters/9.14.2.3/spm/1adb3b9e-f65e-4f65-bc63-63b1cf076bf2.zip",
-            checksum: "4bdefd6c1e90e6af492b3a08200ebace29e485e50e4b3af2d885993d19814745"
+            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/ChartboostYandexMobileAdsAdapters/9.14.2.4/spm/87aaf1c8-b8c1-442e-baac-53e9ebb18bc8.zip",
+            checksum: "a80ac9a3f3b8151b8d79a6559efafd7e11988d9454474a3bd41bb989ef182418"
         ),
         .binaryTarget(
             name: "zMaticooYandexMobileAdsAdapters",
-            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/zMaticooYandexMobileAdsAdapters/2.3.3.1/spm/51513255-d299-410a-82b0-5d660f358651.zip",
-            checksum: "24f5b6ea469d3ac09451e73834c4a15a525d6b652335953663d99fac5e4d69ef"
+            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/zMaticooYandexMobileAdsAdapters/2.3.3.2/spm/4f69e223-910f-4452-917e-fc1356c65137.zip",
+            checksum: "8f77fbf7fcc7f8556bda93b8d3ab215c7049939ea7d5c59e8a6fb848ddb418f4"
         ),
         .binaryTarget(
             name: "InMobiYandexMobileAdsAdapters",
-            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/InMobiYandexMobileAdsAdapters/11.5.0.3/spm/ca0b5af9-cdeb-4da1-84ad-3363fe402fdd.zip",
-            checksum: "3a7e0c4695b75210ba095e3f28a62e5290b902d066ef6bcde4fb40c76a329f44"
+            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/InMobiYandexMobileAdsAdapters/11.5.0.4/spm/76c666be-9785-496e-a8e3-a18d8609cfba.zip",
+            checksum: "0c8f3a880e086ddadd19938073d0d650d70b630f2c99d4a5beef54c1ec7005fe"
         ),
         .binaryTarget(
             name: "PangleYandexMobileAdsAdapters",
-            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/PangleYandexMobileAdsAdapters/8.3.0.1/spm/2fb00da5-7740-47b3-8489-7296ebf9e223.zip",
-            checksum: "90a73bc908c70e4bcf3ae175ec32fcaa1f76a25c8ca5e5de76a1140fbdcf3d2e"
+            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/PangleYandexMobileAdsAdapters/8.3.0.2/spm/0f8e3427-6616-4425-a5a2-8ff41e743403.zip",
+            checksum: "28124152d2543711acfaa9ba32765debf50eb884f973f3969f73c8bbeae66090"
         ),
         .binaryTarget(
             name: "BigoADSYandexMobileAdsAdapters",
-            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/BigoADSYandexMobileAdsAdapters/6.1.0.3/spm/fd6d2550-d26b-4169-8f97-39ffc0ba4532.zip",
-            checksum: "446c0331a0ef43542d4a3ecb09cdb040305bc301cb2821ef2e59be7ebfc1100a"
+            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/BigoADSYandexMobileAdsAdapters/6.1.0.4/spm/81944def-4af7-45df-8e61-4cf39a4c5f20.zip",
+            checksum: "c5ee245070b23685682206a4ed8cb493a193953863740c53271a2e67e6168b3a"
         ),
         .binaryTarget(
             name: "BidMachineYandexMobileAdsAdapters",
-            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/BidMachineYandexMobileAdsAdapters/3.8.2.1/spm/e0c512ce-397b-4ca9-8f5a-30c5f06de2ab.zip",
-            checksum: "effe94cd7c5ebe1ffd88ed1c8f28ff8c40df68513b3b07bcd6f450e720b87ed2"
+            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/BidMachineYandexMobileAdsAdapters/3.8.2.2/spm/ad7c210a-6027-4c28-b114-73086bb7a758.zip",
+            checksum: "6a25e776a4159093dd2b1264166e2920a6489a154162bf69b4eeaea08188adfa"
         ),
         .binaryTarget(
             name: "MolocoYandexMobileAdsAdapters",
-            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/MolocoYandexMobileAdsAdapters/4.11.1.3/spm/a7a4acea-a226-4822-8bdd-62957ed19c3a.zip",
-            checksum: "88f79911cb1a213b3ff48aba8a4076b293952b000c2969febcaec278e4eb65d5"
+            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/MolocoYandexMobileAdsAdapters/4.11.1.4/spm/b0587308-c1d3-4bca-a6fa-db7e78a1a04a.zip",
+            checksum: "c8d06eba97e47491119d3f0f817d0e21a8fd55703d6f4b933b5f52ddfd5f37f4"
         ),
         .binaryTarget(
             name: "YandexMobileAdsMediation",
-            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/YandexMobileAdsMediation/8.8.1/spm/763d2760-736a-41b2-af4d-445521c7527e.zip",
-            checksum: "131b58150bf324ee93ab8fae37d9f6ca08b4f30675a9a7b3b88e29f0aa727644"
+            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/YandexMobileAdsMediation/8.8.2/spm/9caf3950-6b56-489a-a325-a171641fbec5.zip",
+            checksum: "d8ef6e2a2af30f49c75af9d6987fbb7308ca59559f9ee3781c46c63b526e3c43"
         ),
         .binaryTarget(
             name: "YandexMobileAdsMediationExtras",
-            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/YandexMobileAdsMediationExtras/8.8.1/spm/044abd92-2587-4047-a403-34eb1b5fdac9.zip",
-            checksum: "de28afbdd971372c2a82f375674803737b0d2e4ba2657b62cf5920821ef1a75b"
+            url: "https://ads-mobile-sdk.s3.yandex.net/Yandex/YandexMobileAdsMediationExtras/8.8.2/spm/81e1b999-6131-4dfe-8628-3b6df3be2d6a.zip",
+            checksum: "d271806e45eaf8b11ff42b3cd786d737d5ed6f9e0b48336fd0d758809aa3eab0"
         )
     ]
 )
